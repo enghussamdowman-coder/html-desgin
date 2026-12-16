@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1344 768" role="img" aria-labelledby="title desc">
+<title id="title">Animated social app icons</title>
+<desc id="desc">Six colorful social app icons floating above glowing flowing neon ribbons on a transparent background.</desc>
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65c8ff"/><stop offset=".48" stop-color="#1685ef"/><stop offset="1" stop-color="#0750b8"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75ff91"/><stop offset=".5" stop-color="#12c94e"/><stop offset="1" stop-color="#07943d"/></linearGradient>
+  <linearGradient id="white" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9dce2"/></linearGradient>
+  <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff65a"/><stop offset=".55" stop-color="#ffd900"/><stop offset="1" stop-color="#e6a900"/></linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#33333e"/><stop offset=".55" stop-color="#090910"/><stop offset="1" stop-color="#17121f"/></linearGradient>
+  <linearGradient id="insta" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ffb52e"/><stop offset=".38" stop-color="#ed3e78"/><stop offset=".72" stop-color="#a33be5"/><stop offset="1" stop-color="#5149df"/></linearGradient>
+  <linearGradient id="ribbonA"><stop stop-color="#087bff" stop-opacity="0"/><stop offset=".22" stop-color="#1599ff"/><stop offset=".5" stop-color="#45e8ff"/><stop offset=".78" stop-color="#1b8cff"/><stop offset="1" stop-color="#087bff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ribbonB"><stop stop-color="#00e77b" stop-opacity="0"/><stop offset=".3" stop-color="#00ed9a"/><stop offset=".65" stop-color="#b7ff76"/><stop offset="1" stop-color="#00e77b" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ribbonC"><stop stop-color="#ffcf19" stop-opacity="0"/><stop offset=".4" stop-color="#fff06a"/><stop offset=".7" stop-color="#ffbd21"/><stop offset="1" stop-color="#ffcf19" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ribbonD"><stop stop-color="#f02dce" stop-opacity="0"/><stop offset=".4" stop-color="#f43ed6"/><stop offset=".7" stop-color="#9d4bff"/><stop offset="1" stop-color="#f02dce" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="15"/></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="11"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="shine" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .float{transform-box:fill-box;transform-origin:center;animation:float 4.8s ease-in-out infinite}
+    .f2{animation-delay:-.8s}.f3{animation-delay:-1.6s}.f4{animation-delay:-2.4s}.f5{animation-delay:-3.2s}.f6{animation-delay:-4s}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-17px) rotate(1deg)}}
+    .wave{fill:none;stroke-width:17;stroke-linecap:round;filter:url(#glow);opacity:.7;stroke-dasharray:420 1600;animation:flow 8s linear infinite}
+    .wave.core{stroke-width:5;filter:url(#soft);opacity:.85;stroke-dasharray:260 1500;animation-duration:6s}
+    @keyframes flow{to{stroke-dashoffset:-2020}}
+    .spark{transform-box:fill-box;transform-origin:center;animation:twinkle 2.2s ease-in-out infinite}
+    @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.55) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(45deg)}}
+    .pulse{animation:pulse 3s ease-in-out infinite;transform-origin:center}
+    @keyframes pulse{0%,100%{opacity:.18;transform:scale(.94)}50%{opacity:.5;transform:scale(1.06)}}
+  </style>
+</defs>
+
+<!-- Neon light trails; the SVG canvas itself stays transparent -->
+<g opacity=".9">
+  <path d="M-40 420 C110 330 170 520 330 430 S540 310 700 410 S920 520 1080 420 S1260 330 1390 405" stroke="url(#ribbonA)" stroke-width="34" fill="none" filter="url(#glow)" class="pulse"/>
+  <path d="M-40 420 C110 330 170 520 330 430 S540 310 700 410 S920 520 1080 420 S1260 330 1390 405" stroke="url(#ribbonA)" stroke-width="7" fill="none" opacity=".9"/>
+  <path d="M-30 455 C130 510 230 340 390 390 S570 500 740 390 S940 330 1090 420 S1270 480 1380 390" stroke="url(#ribbonB)" stroke-width="25" fill="none" filter="url(#glow)" opacity=".75"/>
+  <path d="M-30 455 C130 510 230 340 390 390 S570 500 740 390 S940 330 1090 420 S1270 480 1380 390" stroke="url(#ribbonB)" stroke-width="5" fill="none" opacity=".8"/>
+  <path d="M-30 395 C130 460 230 300 390 360 S570 470 740 370 S940 300 1090 390 S1270 450 1380 360" stroke="url(#ribbonC)" stroke-width="22" fill="none" filter="url(#glow)" opacity=".65"/>
+  <path d="M-30 395 C130 460 230 300 390 360 S570 470 740 370 S940 300 1090 390 S1270 450 1380 360" stroke="url(#ribbonC)" stroke-width="4" fill="none" opacity=".85"/>
+  <path d="M-40 470 C120 390 230 530 390 455 S570 350 740 440 S930 510 1090 430 S1260 360 1390 455" stroke="url(#ribbonD)" stroke-width="25" fill="none" filter="url(#glow)" opacity=".7"/>
+  <path d="M-40 470 C120 390 230 530 390 455 S570 350 740 440 S930 510 1090 430 S1260 360 1390 455" stroke="url(#ribbonD)" stroke-width="5" fill="none" opacity=".8"/>
+  <path class="wave" stroke="url(#ribbonA)" d="M-40 420 C110 330 170 520 330 430 S540 310 700 410 S920 520 1080 420 S1260 330 1390 405"/>
+  <path class="wave core" stroke="url(#ribbonB)" d="M-30 455 C130 510 230 340 390 390 S570 500 740 390 S940 330 1090 420 S1270 480 1380 390"/>
+</g>
+
+<!-- Soft colored halos behind the icons -->
+<g filter="url(#glow)" opacity=".5">
+ <ellipse cx="164" cy="377" rx="85" ry="92" fill="#168cff"/>
+ <ellipse cx="367" cy="377" rx="85" ry="92" fill="#00ec65"/>
+ <ellipse cx="570" cy="377" rx="85" ry="92" fill="#ffffff"/>
+ <ellipse cx="773" cy="377" rx="85" ry="92" fill="#ffe500"/>
+ <ellipse cx="976" cy="377" rx="85" ry="92" fill="#22d9dc"/>
+ <ellipse cx="1179" cy="377" rx="85" ry="92" fill="#e43ed5"/>
+</g>
+
+<!-- MINI chat -->
+<g class="float" filter="url(#shadow)">
+ <rect x="84" y="300" width="160" height="158" rx="38" fill="url(#blue)" stroke="#78caff" stroke-width="3"/>
+ <path d="M118 342 Q118 329 135 329 H193 Q210 329 210 346 V393 Q210 410 193 410 H151 L125 429 V410 Q118 406 118 393Z" fill="#fff" opacity=".98"/>
+ <text x="164" y="390" font-family="Arial,sans-serif" font-size="38" font-weight="800" text-anchor="middle" fill="#2879c7">mini</text>
+ <path d="M101 318 Q164 296 226 321" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- WhatsApp -->
+<g class="float f2" filter="url(#shadow)">
+ <rect x="287" y="300" width="160" height="158" rx="38" fill="url(#green)" stroke="#7dffa0" stroke-width="3"/>
+ <path d="M367 328 C337 328 315 350 315 379 C315 390 319 400 325 408 L320 430 L343 424 C350 428 358 430 367 430 C397 430 420 407 420 379 C420 350 397 328 367 328Z" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M350 354 C346 351 342 354 340 359 C336 369 349 389 363 399 C378 410 391 408 397 398 C400 393 398 390 393 388 L380 382 L373 390 C366 388 356 379 353 370 L359 363Z" fill="#fff"/>
+ <path d="M303 317 Q365 295 431 320" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- YouTube -->
+<g class="float f3" filter="url(#shadow)">
+ <rect x="490" y="300" width="160" height="158" rx="38" fill="url(#white)" stroke="#fff" stroke-width="3"/>
+ <rect x="516" y="340" width="108" height="76" rx="22" fill="#ed1f2b"/>
+ <path d="M560 357 L560 399 L595 378Z" fill="#fff"/>
+ <path d="M506 318 Q570 296 635 321" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- Snapchat -->
+<g class="float f4" filter="url(#shadow)">
+ <rect x="693" y="300" width="160" height="158" rx="38" fill="url(#yellow)" stroke="#fff36b" stroke-width="3"/>
+ <path d="M773 328 C750 328 746 346 748 365 L731 374 Q727 380 736 384 L748 388 C750 400 758 406 766 411 C770 414 772 420 773 424 C780 418 785 418 792 424 C793 418 796 414 800 411 C810 406 817 400 819 388 L831 384 Q840 380 835 374 L818 365 C820 346 815 328 792 328Z" fill="#fff" stroke="#25252a" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M709 318 Q773 296 838 321" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- TikTok -->
+<g class="float f5" filter="url(#shadow)">
+ <rect x="896" y="300" width="160" height="158" rx="38" fill="url(#dark)" stroke="#4a4b59" stroke-width="3"/>
+ <path d="M978 330 V390 C978 407 965 419 949 419 C934 419 923 408 923 394 C923 378 936 367 953 369 V387 C947 385 941 389 941 395 C941 401 947 405 953 402 C960 400 960 393 960 386 V330Z" fill="#25f4ee" opacity=".95" transform="translate(-4 0)"/>
+ <path d="M989 324 V383 C989 400 976 412 960 412 C945 412 934 401 934 387 C934 371 947 360 964 362 V380 C958 378 952 382 952 388 C952 394 958 398 964 395 C971 393 971 386 971 379 V324 H990 C992 337 1002 346 1017 348 V367 C1005 366 995 360 989 351Z" fill="#fe2c55"/>
+ <path d="M984 324 V383 C984 400 971 412 955 412 C940 412 929 401 929 387 C929 371 942 360 959 362 V380 C953 378 947 382 947 388 C947 394 953 398 959 395 C966 393 966 386 966 379 V324 H985 C987 337 997 346 1012 348 V367 C1000 366 990 360 984 351Z" fill="#fff"/>
+ <path d="M912 318 Q976 296 1041 321" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- Instagram -->
+<g class="float f6" filter="url(#shadow)">
+ <rect x="1099" y="300" width="160" height="158" rx="38" fill="url(#insta)" stroke="#f7a2f0" stroke-width="3"/>
+ <rect x="1132" y="333" width="94" height="92" rx="27" fill="none" stroke="#fff" stroke-width="9"/>
+ <circle cx="1179" cy="379" r="23" fill="none" stroke="#fff" stroke-width="9"/>
+ <circle cx="1208" cy="350" r="7" fill="#fff"/>
+ <path d="M1115 318 Q1179 296 1244 321" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- Glimmering particles -->
+<g fill="#fff">
+ <path class="spark" d="M468 307 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z" opacity=".9"/>
+ <path class="spark" d="M668 282 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z" style="animation-delay:-.6s" opacity=".8"/>
+ <path class="spark" d="M876 444 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z" style="animation-delay:-1.1s" opacity=".8"/>
+ <path class="spark" d="M1069 295 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3Z" style="animation-delay:-1.5s" opacity=".8"/>
+ <circle class="spark" cx="445" cy="283" r="2.5" style="animation-delay:-.3s"/>
+ <circle class="spark" cx="1268" cy="293" r="2.5" style="animation-delay:-1s"/>
+ <circle class="spark" cx="54" cy="397" r="2.5" style="animation-delay:-1.4s"/>
+ <circle class="spark" cx="1075" cy="488" r="2" style="animation-delay:-.8s"/>
+ <circle class="spark" cx="269" cy="477" r="2" style="animation-delay:-1.8s"/>
+</g>
+</svg>
