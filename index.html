@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 
 <head>
-  
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090713">
@@ -3287,9 +3287,148 @@
         animation: none
       }
     }
+
+    .spotlight-icon.app-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      background: #1b1629;
+    }
+
+    .spotlight-icon.app-icon img {
+      width: 99%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .spotlight-icon.app-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .spotlight-icon.app-icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    #spotlight-more .kamlna-svg-wrap {
+      width: 64px;
+      height: 64px;
+      padding: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+    }
+
+    #spotlight-more .kamlna-animated-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .c5r-svg-wrap {
+      width: 64px;
+      height: 64px;
+      padding: 0 !important;
+      border-radius: 18px;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+    }
+
+    .c5r-animated-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .c5r-artwork-layer {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: c5rFloat 3.2s ease-in-out infinite;
+    }
+
+    .c5r-glint-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: c5rPulseRing 2.8s ease-in-out infinite;
+    }
+
+    .c5r-star-1 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: c5rTwinkle 2.1s ease-in-out infinite;
+    }
+
+    .c5r-star-2 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: c5rTwinkle 2.6s ease-in-out infinite 0.8s;
+    }
+
+    @keyframes c5rFloat {
+
+      0%,
+      100% {
+        transform: translateY(0px) scale(1);
+      }
+
+      50% {
+        transform: translateY(-2.5px) scale(1.03);
+      }
+    }
+
+    @keyframes c5rPulseRing {
+
+      0%,
+      100% {
+        opacity: 0.45;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes c5rTwinkle {
+
+      0%,
+      100% {
+        transform: scale(0.7) rotate(0deg);
+        opacity: 0.4;
+      }
+
+      50% {
+        transform: scale(1.25) rotate(45deg);
+        opacity: 1;
+      }
+    }
   </style>
- 
-  </head>
+
+</head>
 
 <body>
   <header class="site-header canva-header" id="site-header">
@@ -3326,7 +3465,8 @@
           <p class="hero-desc canva-text">اكتشف عالم تطبيقات وألعاب البلس في مكان واحد. تجربة سلسة، خيارات واسعة، وخطوات
             تفعيل واضحة لتبدأ رحلتك بكل سهولة.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary canva-button" href="#apps"><i data-lucide="grid-2x2"></i> تصفح التطبيقات الموجودة
+            <a class="btn btn-primary canva-button" href="https://c5r.plus/ar/iapps" target="_blank"
+              rel="noopener noreferrer"><i data-lucide="grid-2x2"></i> تصفح التطبيقات الموجودة
               <i data-lucide="arrow-left"></i></a> <a class="btn btn-secondary canva-button" href="#activation"><i
                 data-lucide="play-circle"></i> طريقة التفعيل</a>
           </div>
@@ -3529,9 +3669,80 @@
             <h2 class="section-title" id="apps-title">تصفح التطبيقات المتوفرة</h2>
             <p class="section-sub canva-text">لمحة عن الفئات التي يمكنك استكشافها في متجر صخر.</p>
           </div>
+
           <div class="counter-pill canva-tag">
-            أكثر من <strong id="app-counter">0</strong> تطبيق
+            <div class="counter-content">
+              <div class="counter-text">
+                أكثر من <strong id="app-counter">0</strong> تطبيق
+              </div>
+
+              <img src="social_apps_neon_animated.svg" class="counter-image" alt="تطبيقات التواصل الاجتماعي">
+            </div>
           </div>
+
+          <style>
+            .counter-pill.canva-tag {
+              width: 100%;
+              max-width: 420px;
+              margin: 15px auto;
+              padding: 12px 16px;
+              box-sizing: border-box;
+              border-radius: 18px;
+              overflow: hidden;
+            }
+
+            .counter-content {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 10px;
+              width: 100%;
+            }
+
+            .counter-text {
+              flex: 0 0 auto;
+              white-space: nowrap;
+              text-align: center;
+              font-size: 15px;
+            }
+
+            .counter-text strong {
+              font-size: 23px;
+              font-weight: 900;
+            }
+
+            .counter-image {
+              display: block;
+              width: 65%;
+              max-width: 230px;
+              min-width: 0;
+              height: auto;
+              object-fit: contain;
+            }
+
+            @media (max-width: 380px) {
+              .counter-pill.canva-tag {
+                padding: 8px;
+              }
+
+              .counter-content {
+                gap: 5px;
+              }
+
+              .counter-text {
+                font-size: 12px;
+              }
+
+              .counter-text strong {
+                font-size: 19px;
+              }
+
+              .counter-image {
+                width: 62%;
+              }
+            }
+          </style>
+
         </div>
         <div class="app-grid">
           <article class="app-card glass canva-card reveal">
@@ -3625,9 +3836,40 @@
         </div>
         <div class="spotlight-track canva-list" id="spotlight-track" role="region" aria-label="بطاقات مزايا التطبيقات"
           tabindex="0">
+          <!-- 01 / 05 - Instagram C5R -->
           <article class="spotlight-card canva-card" id="spotlight-instagram">
             <div class="spotlight-card-head">
-              <span class="spotlight-icon" aria-hidden="true"><i data-lucide="instagram"></i></span>
+              <span class="spotlight-icon app-icon c5r-svg-wrap" aria-hidden="true">
+                <svg class="c5r-animated-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <clipPath id="igCardClip">
+                      <rect x="3" y="3" width="114" height="114" rx="28" />
+                    </clipPath>
+                    <linearGradient id="igBgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#18122b" />
+                      <stop offset="55%" stop-color="#281b47" />
+                      <stop offset="100%" stop-color="#120d21" />
+                    </linearGradient>
+                    <linearGradient id="igGoldBorder" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ffe58f" />
+                      <stop offset="50%" stop-color="#d4a024" />
+                      <stop offset="100%" stop-color="#ffcf56" />
+                    </linearGradient>
+                  </defs>
+                  <g clip-path="url(#igCardClip)">
+                    <rect x="0" y="0" width="120" height="120" fill="url(#igBgGrad)" />
+                    <g class="c5r-artwork-layer">
+                      <image href="2.png" x="18" y="18" width="84" height="84" preserveAspectRatio="xMidYMid meet" />
+                    </g>
+                    <path class="c5r-star-1"
+                      d="M95 22 L97.2 27.8 L103 30 L97.2 32.2 L95 38 L92.8 32.2 L87 30 L92.8 27.8 Z" fill="#ffd454" />
+                    <path class="c5r-star-2"
+                      d="M24 88 L25.6 92.4 L30 94 L25.6 95.6 L24 100 L22.4 95.6 L18 94 L22.4 92.4 Z" fill="#ffffff" />
+                    <rect class="c5r-glint-ring" x="4.5" y="4.5" width="111" height="111" rx="26" fill="none"
+                      stroke="url(#igGoldBorder)" stroke-width="2" />
+                  </g>
+                </svg>
+              </span>
               <div>
                 <h3 dir="ltr">Instagram C5R</h3>
                 <span class="spotlight-number">01 / 05</span>
@@ -3643,9 +3885,41 @@
               <li><span class="spotlight-check" aria-hidden="true">✓</span>وغيرها كثير تكتشفها بنفسك</li>
             </ul>
           </article>
+
+          <!-- 02 / 05 - TikTok c5r -->
           <article class="spotlight-card tiktok canva-card" id="spotlight-tiktok">
             <div class="spotlight-card-head">
-              <span class="spotlight-icon" aria-hidden="true"><i data-lucide="music-2"></i></span>
+              <span class="spotlight-icon app-icon c5r-svg-wrap" aria-hidden="true">
+                <svg class="c5r-animated-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <clipPath id="ttCardClip">
+                      <rect x="3" y="3" width="114" height="114" rx="28" />
+                    </clipPath>
+                    <linearGradient id="ttBgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#18122b" />
+                      <stop offset="55%" stop-color="#281b47" />
+                      <stop offset="100%" stop-color="#120d21" />
+                    </linearGradient>
+                    <linearGradient id="ttGoldBorder" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ffe58f" />
+                      <stop offset="50%" stop-color="#d4a024" />
+                      <stop offset="100%" stop-color="#ffcf56" />
+                    </linearGradient>
+                  </defs>
+                  <g clip-path="url(#ttCardClip)">
+                    <rect x="0" y="0" width="120" height="120" fill="url(#ttBgGrad)" />
+                    <g class="c5r-artwork-layer">
+                      <image href="3.png" x="18" y="18" width="84" height="84" preserveAspectRatio="xMidYMid meet" />
+                    </g>
+                    <path class="c5r-star-1"
+                      d="M95 22 L97.2 27.8 L103 30 L97.2 32.2 L95 38 L92.8 32.2 L87 30 L92.8 27.8 Z" fill="#ffd454" />
+                    <path class="c5r-star-2"
+                      d="M24 88 L25.6 92.4 L30 94 L25.6 95.6 L24 100 L22.4 95.6 L18 94 L22.4 92.4 Z" fill="#ffffff" />
+                    <rect class="c5r-glint-ring" x="4.5" y="4.5" width="111" height="111" rx="26" fill="none"
+                      stroke="url(#ttGoldBorder)" stroke-width="2" />
+                  </g>
+                </svg>
+              </span>
               <div>
                 <h3 dir="ltr">TikTok c5r</h3>
                 <span class="spotlight-number">02 / 05</span>
@@ -3660,9 +3934,41 @@
               <li><span class="spotlight-check" aria-hidden="true">✓</span>وغيرها كثير تكتشفها بنفسك</li>
             </ul>
           </article>
+
+          <!-- 03 / 05 - YouTube C5R -->
           <article class="spotlight-card youtube canva-card" id="spotlight-youtube">
             <div class="spotlight-card-head">
-              <span class="spotlight-icon" aria-hidden="true"><i data-lucide="youtube"></i></span>
+              <span class="spotlight-icon app-icon c5r-svg-wrap" aria-hidden="true">
+                <svg class="c5r-animated-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <clipPath id="ytCardClip">
+                      <rect x="3" y="3" width="114" height="114" rx="28" />
+                    </clipPath>
+                    <linearGradient id="ytBgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#18122b" />
+                      <stop offset="55%" stop-color="#281b47" />
+                      <stop offset="100%" stop-color="#120d21" />
+                    </linearGradient>
+                    <linearGradient id="ytGoldBorder" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ffe58f" />
+                      <stop offset="50%" stop-color="#d4a024" />
+                      <stop offset="100%" stop-color="#ffcf56" />
+                    </linearGradient>
+                  </defs>
+                  <g clip-path="url(#ytCardClip)">
+                    <rect x="0" y="0" width="120" height="120" fill="url(#ytBgGrad)" />
+                    <g class="c5r-artwork-layer">
+                      <image href="4.png" x="18" y="18" width="84" height="84" preserveAspectRatio="xMidYMid meet" />
+                    </g>
+                    <path class="c5r-star-1"
+                      d="M95 22 L97.2 27.8 L103 30 L97.2 32.2 L95 38 L92.8 32.2 L87 30 L92.8 27.8 Z" fill="#ffd454" />
+                    <path class="c5r-star-2"
+                      d="M24 88 L25.6 92.4 L30 94 L25.6 95.6 L24 100 L22.4 95.6 L18 94 L22.4 92.4 Z" fill="#ffffff" />
+                    <rect class="c5r-glint-ring" x="4.5" y="4.5" width="111" height="111" rx="26" fill="none"
+                      stroke="url(#ytGoldBorder)" stroke-width="2" />
+                  </g>
+                </svg>
+              </span>
               <div>
                 <h3 dir="ltr">YouTube C5R</h3>
                 <span class="spotlight-number">03 / 05</span>
@@ -3677,9 +3983,41 @@
               <li><span class="spotlight-check" aria-hidden="true">✓</span>وغيرها كثير تكتشفها بنفسك</li>
             </ul>
           </article>
+
+          <!-- 04 / 05 - WhatsApp C5R -->
           <article class="spotlight-card whatsapp canva-card" id="spotlight-whatsapp">
             <div class="spotlight-card-head">
-              <span class="spotlight-icon" aria-hidden="true"><i data-lucide="message-circle"></i></span>
+              <span class="spotlight-icon app-icon c5r-svg-wrap" aria-hidden="true">
+                <svg class="c5r-animated-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <clipPath id="waCardClip">
+                      <rect x="3" y="3" width="114" height="114" rx="28" />
+                    </clipPath>
+                    <linearGradient id="waBgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#18122b" />
+                      <stop offset="55%" stop-color="#281b47" />
+                      <stop offset="100%" stop-color="#120d21" />
+                    </linearGradient>
+                    <linearGradient id="waGoldBorder" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ffe58f" />
+                      <stop offset="50%" stop-color="#d4a024" />
+                      <stop offset="100%" stop-color="#ffcf56" />
+                    </linearGradient>
+                  </defs>
+                  <g clip-path="url(#waCardClip)">
+                    <rect x="0" y="0" width="120" height="120" fill="url(#waBgGrad)" />
+                    <g class="c5r-artwork-layer">
+                      <image href="1.png" x="18" y="18" width="84" height="84" preserveAspectRatio="xMidYMid meet" />
+                    </g>
+                    <path class="c5r-star-1"
+                      d="M95 22 L97.2 27.8 L103 30 L97.2 32.2 L95 38 L92.8 32.2 L87 30 L92.8 27.8 Z" fill="#ffd454" />
+                    <path class="c5r-star-2"
+                      d="M24 88 L25.6 92.4 L30 94 L25.6 95.6 L24 100 L22.4 95.6 L18 94 L22.4 92.4 Z" fill="#ffffff" />
+                    <rect class="c5r-glint-ring" x="4.5" y="4.5" width="111" height="111" rx="26" fill="none"
+                      stroke="url(#waGoldBorder)" stroke-width="2" />
+                  </g>
+                </svg>
+              </span>
               <div>
                 <h3 dir="ltr">WhatsApp C5R</h3>
                 <span class="spotlight-number">04 / 05</span>
@@ -3697,12 +4035,119 @@
           </article>
           <article class="spotlight-card more canva-card" id="spotlight-more">
             <div class="spotlight-card-head">
-              <span class="spotlight-icon" aria-hidden="true"><i data-lucide="gamepad-2"></i></span>
+              <span class="spotlight-icon app-icon kamlna-svg-wrap" aria-hidden="true">
+                <svg class="kamlna-animated-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <clipPath id="kamlnaCardClip">
+                      <rect x="3" y="3" width="114" height="114" rx="28" />
+                    </clipPath>
+
+                    <linearGradient id="kamlnaBgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#18122b" />
+                      <stop offset="55%" stop-color="#281b47" />
+                      <stop offset="100%" stop-color="#120d21" />
+                    </linearGradient>
+
+                    <linearGradient id="kamlnaGoldBorder" x1="0" y1="0" x2="120" y2="120"
+                      gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ffe58f" />
+                      <stop offset="50%" stop-color="#d4a024" />
+                      <stop offset="100%" stop-color="#ffcf56" />
+                    </linearGradient>
+
+                    <style>
+                      .kamlna-artwork-layer {
+                        transform-box: fill-box;
+                        transform-origin: center;
+                        animation: kamlnaFloat 3.2s ease-in-out infinite;
+                      }
+
+                      .kamlna-glint-ring {
+                        transform-box: fill-box;
+                        transform-origin: center;
+                        animation: kamlnaPulseRing 2.8s ease-in-out infinite;
+                      }
+
+                      .kamlna-star-1 {
+                        transform-box: fill-box;
+                        transform-origin: center;
+                        animation: kamlnaTwinkle 2.1s ease-in-out infinite;
+                      }
+
+                      .kamlna-star-2 {
+                        transform-box: fill-box;
+                        transform-origin: center;
+                        animation: kamlnaTwinkle 2.6s ease-in-out infinite 0.8s;
+                      }
+
+                      @keyframes kamlnaFloat {
+
+                        0%,
+                        100% {
+                          transform: translateY(0px) scale(1);
+                        }
+
+                        50% {
+                          transform: translateY(-2.5px) scale(1.02);
+                        }
+                      }
+
+                      @keyframes kamlnaPulseRing {
+
+                        0%,
+                        100% {
+                          opacity: 0.45;
+                        }
+
+                        50% {
+                          opacity: 1;
+                        }
+                      }
+
+                      @keyframes kamlnaTwinkle {
+
+                        0%,
+                        100% {
+                          transform: scale(0.7) rotate(0deg);
+                          opacity: 0.4;
+                        }
+
+                        50% {
+                          transform: scale(1.25) rotate(45deg);
+                          opacity: 1;
+                        }
+                      }
+                    </style>
+                  </defs>
+
+                  <g clip-path="url(#kamlnaCardClip)">
+                    <!-- خلفية متدرجة متناسقة مع الكرت -->
+                    <rect x="0" y="0" width="120" height="120" fill="url(#kamlnaBgGrad)" />
+
+                    <!-- طبقة الصورة الأصلية مع حركة انسيابية -->
+                    <g class="kamlna-artwork-layer">
+                      <image href="all.png" x="4" y="18" width="112" height="84" preserveAspectRatio="xMidYMid meet" />
+                    </g>
+
+                    <!-- نجوم SVG متحركة فوق التصميم -->
+                    <path class="kamlna-star-1"
+                      d="M95 22 L97.2 27.8 L103 30 L97.2 32.2 L95 38 L92.8 32.2 L87 30 L92.8 27.8 Z" fill="#ffd454" />
+                    <path class="kamlna-star-2"
+                      d="M24 88 L25.6 92.4 L30 94 L25.6 95.6 L24 100 L22.4 95.6 L18 94 L22.4 92.4 Z" fill="#ffffff" />
+
+                    <!-- إطار ذهبي ناعم بتوهج متحرك -->
+                    <rect class="kamlna-glint-ring" x="4.5" y="4.5" width="111" height="111" rx="26" fill="none"
+                      stroke="url(#kamlnaGoldBorder)" stroke-width="2" />
+                  </g>
+                </svg>
+              </span>
+
               <div>
                 <h3>وغيرها كثير (ألعاب وتطبيقات - ميني)</h3>
                 <span class="spotlight-number">05 / 05</span>
               </div>
             </div>
+
             <ul class="spotlight-features">
               <li><span class="spotlight-check" aria-hidden="true">✓</span>ألعاب مدفوعة مثل ماين كرافت</li>
               <li><span class="spotlight-check" aria-hidden="true">✓</span>ألعاب معدلة مثل كلاش رويال</li>
@@ -3903,7 +4348,7 @@
         </ol>
       </div>
     </section>
-   
+
     <section class="final-section canva-section" aria-labelledby="final-title">
       <div class="shell">
         <div class="final-card canva-banner reveal">
